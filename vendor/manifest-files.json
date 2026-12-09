@@ -1,0 +1,18 @@
+{
+  "files": [
+    "vendor/tesseract/tesseract.min.js",
+    "vendor/tesseract/worker.min.js",
+    "vendor/tesseract/tesseract-core-lstm.js",
+    "vendor/tesseract/tesseract-core-lstm.wasm",
+    "vendor/tesseract/tesseract-core-lstm.wasm.js",
+    "vendor/tesseract/tesseract-core-simd-lstm.js",
+    "vendor/tesseract/tesseract-core-simd-lstm.wasm",
+    "vendor/tesseract/tesseract-core-simd-lstm.wasm.js",
+    "vendor/tesseract/lang/eng.traineddata.gz",
+    "vendor/tesseract/lang/chi_tra.traineddata.gz",
+    "vendor/tesseract/lang/chi_sim.traineddata.gz",
+    "vendor/bwip-js/bwip-js-min.js",
+    "icons/icon-192.png",
+    "icons/icon-512.png"
+  ]
+}

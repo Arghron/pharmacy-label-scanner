@@ -1,0 +1,19 @@
+{
+  "name": "pharmacy-label-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline standalone PWA for HA pharmacy minibox label scanning (OCR) and 100x80mm Zebra 2D barcode printing",
+  "scripts": {
+    "copy-vendor": "node scripts/copy-vendor.mjs",
+    "test": "node --test tests/ocr-parser.test.mjs tests/barcode-and-offline.test.mjs"
+  },
+  "dependencies": {
+    "@tesseract.js-data/chi_sim": "^1.0.0",
+    "@tesseract.js-data/chi_tra": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "bwip-js": "^4.5.1",
+    "tesseract.js": "^5.1.1",
+    "tesseract.js-core": "^5.1.1"
+  }
+}
