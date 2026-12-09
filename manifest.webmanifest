@@ -1,0 +1,25 @@
+{
+  "name": "Pharmacy 2D Label Scanner & Generator",
+  "short_name": "Rx 2D Label",
+  "description": "Offline pharmacy drug box OCR scanner (Lot/Batch & Expiry) and 100x80mm Zebra 2D barcode label generator.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#134e4a",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
