@@ -2516,7 +2516,7 @@ function registerOfflineServiceWorker() {
       .register("./sw.js")
       .then(() => {
         const badge = document.getElementById("offlineReadyBadge");
-        if (badge) badge.textContent = "Offline PWA Cached (v6)";
+        if (badge) badge.textContent = "Offline PWA Cached (v7)";
       })
       .catch((err) => console.warn("Service worker registration skipped:", err));
   }

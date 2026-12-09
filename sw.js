@@ -1,4 +1,4 @@
-const CACHE_NAME = "rx-label-scanner-v6";
+const CACHE_NAME = "rx-label-scanner-v7";
 
 const CORE_ASSETS = [
   "./",
@@ -16,8 +16,6 @@ const CORE_ASSETS = [
   "./vendor/paddleocr/paddle-ocr.bundle.js",
   "./vendor/paddleocr/ort/ort-wasm-simd-threaded.mjs",
   "./vendor/paddleocr/ort/ort-wasm-simd-threaded.wasm",
-  "./vendor/paddleocr/ort/ort-wasm-simd-threaded.jsep.mjs",
-  "./vendor/paddleocr/ort/ort-wasm-simd-threaded.jsep.wasm",
   "./vendor/paddleocr/models/PP-OCRv6_tiny_det.ort",
   "./vendor/paddleocr/models/PP-OCRv6_tiny_rec.ort",
   "./vendor/paddleocr/models/ppocrv6_tiny_dict.txt",
